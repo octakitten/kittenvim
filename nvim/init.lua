@@ -53,6 +53,7 @@ wk.add({
 { "<leader>fg", builtin.live_grep, mode = "n", desc = "Telescope live grep" },
 { "<leader>fb", builtin.buffers, mode = "n", desc = "Telescope buffers" },
 { "<leader>fh", builtin.help_tags, mode = "n", desc = "Telescope help tags" },
+{ "<leader>ft", ":Neotree", mode = "n", desc = "Open Neotree file explorer" },
 { "<leader>dd", "<cmd>Trouble diagnostics toggle<cr>", mode = "n", desc = "Diagnostics (Trouble)" },
 { "<leader>db", "<cmd>Trouble diagnostics toggle filter.buf=0<cr>", mode = "n", desc = "Trouble buffer diagnostics" },
 { "<leader>rq", ":norm! @r", mode = "n", desc = "Reuse macro in slot r" },
